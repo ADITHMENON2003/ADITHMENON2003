@@ -18,7 +18,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:YOUR.EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="adithmenon12b@gmail.com" />
+    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://YOUR-PORTFOLIO-OR-RESUME-URL">
     <img src="https://img.shields.io/badge/Portfolio_%2F_Resume-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
