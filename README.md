@@ -10,7 +10,7 @@ Ernakulam, Kerala, India
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-adithmenon2003.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=white)](https://adithmenon2003.github.io)
 [![Email](https://img.shields.io/badge/Email-adithmenon12b%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=white)](mailto:adithmenon12b@gmail.com)
-![Open to Work](https://img.shields.io/badge/Status-Open_to_SDE_Roles-059669?style=flat-square)
+![Fresher](https://img.shields.io/badge/Status-Fresher-059669?style=flat-square)
 
 </div>
 
@@ -28,25 +28,11 @@ Aspiring Software Developer focused on building reliable backend services, full-
 
 ---
 
-### Technical Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Languages** | Java, JavaScript (ES6+), Python, HTML5, CSS3 |
-| **Backend & APIs** | Spring Boot, Spring Security, JWT, Node.js, Express.js, Django, Flask |
-| **Frontend** | React, React Router, Axios |
-| **Databases & ML** | MongoDB (Mongoose / Spring Data), SQLite, scikit-learn |
-| **Tools** | Git, GitHub, Maven, Postman, VS Code, IntelliJ IDEA |
-
-<details>
-<summary><b>View Core Skill Badges</b></summary>
-<br/>
+### Skills
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,js,react,nodejs,express,mongodb,python,django,flask,sklearn,sqlite,html,css,git,github,maven,postman,vscode" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=java,spring,js,react,nodejs,express,mongodb,python,django,flask,sklearn,sqlite,html,css,git,github,maven,postman,vscode" alt="Skills" />
 </div>
-
-</details>
 
 ---
 
