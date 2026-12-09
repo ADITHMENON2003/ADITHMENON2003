@@ -1,30 +1,18 @@
-<!-- Header Banner -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Adith%20Menon&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20%26%20Backend%20Developer%20%7C%20Java%20%E2%80%A2%20MERN%20%E2%80%A2%20Python&descAlignY=55&descSize=16" alt="Adith Menon Banner" />
-</div>
+<h1 align="center">Hi 👋, I'm Adith Menon</h1>
+<h3 align="center">Fresher Software Developer | Backend &amp; Full-Stack (Java • MERN • Python)</h3>
 
-<!-- Animated Tagline -->
-<div align="center">
-  <a href="https://github.com/ADITHMENON2003">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Fresher+Software+Developer+%7C+Open+to+Work;Java+(Spring+Boot)+%26+MERN+Stack+Developer;Python+(Django+%2F+Flask+%2F+ML)+Builder" alt="Typing SVG" />
-  </a>
-</div>
-
-<br/>
-
-<!-- Connect & Profile Views -->
-<div align="center">
+<p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:adithmenon12b@gmail.com">
     <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://YOUR-PORTFOLIO-OR-RESUME-URL">
-    <img src="https://img.shields.io/badge/Portfolio_%2F_Resume-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://adithmenon2003.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=ADITHMENON2003&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-</div>
+  <img src="https://img.shields.io/github/followers/ADITHMENON2003?label=Followers&style=for-the-badge&color=0ea5e9&logo=github" alt="GitHub Followers" />
+</p>
 
 ---
 
@@ -117,24 +105,8 @@ availability: Immediately available for Internships & Full-Time SDE Roles
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 GitHub Streak
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ADITHMENON2003&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=ADITHMENON2003&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADITHMENON2003&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ADITHMENON2003&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
-</div>
-
-<!-- Footer Banner -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="Footer Banner" />
+  <img src="https://streak-stats.demolab.com?user=ADITHMENON2003&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
