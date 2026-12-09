@@ -20,6 +20,7 @@
 
 ```yaml
 name: Adith Menon
+email: adithmenon12b@gmail.com
 location: Ernakulam, Kerala, India
 role: Fresher Software Developer (Backend & Full-Stack)
 focus:
@@ -28,6 +29,8 @@ focus:
   - Deploying ML-powered web applications (Flask, scikit-learn)
 availability: Immediately available for Internships & Full-Time SDE Roles
 ```
+
+📫 **Reach me at:** [adithmenon12b@gmail.com](mailto:adithmenon12b@gmail.com)
 
 ---
 
